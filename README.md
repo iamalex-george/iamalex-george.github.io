@@ -1,19 +1,37 @@
 # Eya George Ibezimako — Cybersecurity Portfolio
 
-A static, responsive portfolio website for showcasing completed cybersecurity projects and professional contact information.
+A responsive portfolio presenting professional experience, cybersecurity projects, technical skills, education and contact information.
 
-## Publish with GitHub Pages
+## GitHub Pages
 
-1. Open **Settings → Pages**.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select branch `main`, folder `/ (root)`, and save.
-4. The site will be available at `https://iamalex-geoege.github.io` after GitHub Pages finishes publishing.
+After renaming this repository to `iamalex-george.github.io`, GitHub Pages can publish the site at:
 
-## Before publishing
+`https://iamalex-george.github.io`
 
-- Confirm all project descriptions and dates are accurate.
-- Add the VendorHub repository link once public.
-- Add the SecureBank Mini EDR repository link if permission allows public attribution.
-- SecureWatch is an educational prototype using synthetic lab data, not a production SIEM. VendorHub is a controlled SSRF lab.
+If the repository has not yet been renamed, its current Pages address may differ.
 
-Contact: eyageorge94@gmail.com
+## Portfolio sections
+
+- Professional profile and career focus
+- Cybersecurity projects: SecureWatch, VendorHub SSRF, SecureBank Mini EDR contribution and practical Linux/network reconnaissance labs
+- Professional experience: Mecor Company, SBTS Group and Blue Doves Digital Center
+- Technical and professional skills
+- Education, cybersecurity training and languages
+- Public contact information
+
+## Project repositories
+
+- [SecureWatch](https://github.com/iamalex-george/SecureWatch)
+- [VendorHub-SSRF](https://github.com/iamalex-george/VendorHub-SSRF)
+
+SecureWatch and VendorHub are educational projects intended for controlled local testing. Their project documentation describes scope, limitations and verification evidence. SecureBank Mini EDR was a collaborative training project; the portfolio describes the user's Incident Investigation contribution without claiming ownership of the entire project.
+
+## Contact
+
+eyageorge94@gmail.com
+
+## Maintenance notes
+
+- Keep project descriptions aligned with their respective repository documentation.
+- Add a public SecureBank Mini EDR repository link only when the repository and permission to attribute the contribution are confirmed.
+- Review dates and employment details before making future changes.
